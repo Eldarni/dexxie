@@ -1,0 +1,82 @@
+//
+@use './pseudo' as *;
+
+//a row of tabs above a panel, fills whatever it's put in, so the panel can take what's left and scroll
+.tabs {
+
+    //
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    //
+    flex: 1;
+    min-height: 0;
+
+    //styled like the dropdown, no boxes, the selected one bold with a short red bar under it
+    .tabs-list {
+        display: flex;
+        gap: 0.3rem;
+    }
+
+    //
+    .tab {
+
+        //
+        all: unset;
+
+        //
+        position: relative;
+
+        //
+        padding: 0.4rem 0.9rem;
+        border-radius: 0.3rem;
+
+        //
+        color: var(--colour-foreground);
+        opacity: 0.7;
+        cursor: pointer;
+
+        //
+        transition: background-color 0.1s ease, opacity 0.1s ease;
+
+        //
+        &:hover {
+            opacity: 1;
+            background-color: color-mix(in srgb, var(--colour-foreground), transparent 90%);
+        }
+
+        //
+        &:focus-visible {
+            outline: 0.2rem solid var(--colour-blue);
+            outline-offset: 0.1rem;
+        }
+
+        //
+        &[aria-selected="true"] {
+
+            //
+            opacity: 1;
+            font-weight: 600;
+
+            //
+            &::after {
+                @include pseudo($inset-block-end: 0, $inset-inline: 0.9rem);
+                height: 3px;
+                border-radius: 3px;
+                background-color: var(--colour-pokedex-light-red);
+            }
+
+        }
+
+    }
+
+    //the tab's content, takes the rest of the height and scrolls
+    .tabs-panel {
+        flex: 1;
+        min-height: 0;
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+}
