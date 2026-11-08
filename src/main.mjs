@@ -28,6 +28,9 @@ import { renderPokemonList, filterPokemonList, updateAllCardTags, getVisiblePoke
 import { initialiseSelectionBar } from './common/selectionBar.mjs';
 
 //
+import { showTagManager } from './common/tagManager.mjs';
+
+//
 initializeAndMigrateStores();
 
 //
@@ -56,6 +59,9 @@ searchBar.addEventListener('input', (event) => {
 //
 document.querySelector('button[data-action="export-tags"]').addEventListener('click', exportPokemonData);
 document.querySelector('button[data-action="import-tags"]').addEventListener('click', importPokemonData);
+
+//
+document.querySelector('button[data-action="manage-tags"]').addEventListener('click', () => showTagManager());
 
 //
 document.querySelector('button[data-action="copy-list"]').addEventListener('click', () => {

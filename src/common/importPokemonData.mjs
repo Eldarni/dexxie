@@ -4,7 +4,7 @@ import { setLocalStorageJSON } from '../../utilities/storage.mjs';
 import { toast } from '../../utilities/toaster.mjs';
 
 //
-import { getCollection } from './store.mjs';
+import { getCollection, addImportedTags } from './store.mjs';
 
 //
 import { emit } from '../../utilities/events.mjs';
@@ -37,6 +37,9 @@ export async function importPokemonData() {
 
         //
         setLocalStorageJSON(`${collection}:pokemon`, importData);
+
+        //any tags the pool doesn't have yet are added, so nothing in the file is lost
+        addImportedTags(Object.values(importData).flat(), collection);
 
         //
         emit('pokemon-list-updated');

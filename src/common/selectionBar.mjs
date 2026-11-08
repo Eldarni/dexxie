@@ -84,7 +84,7 @@ function renderSelectionBar() {
     count.textContent = `${selection.length.toLocaleString('en-GB')} selected` + ((hiddenCount > 0) ? ` (${hiddenCount.toLocaleString('en-GB')} hidden)` : '');
 
     //
-    tags.replaceChildren(...getTags().map(tag => createTagStateButton(tag, 'off', 'tag')));
+    tags.replaceChildren(...getTags().map(tag => createTagStateButton(tag.key, tag.label, 'off', 'tag')));
 
     //
     updateTagStates();

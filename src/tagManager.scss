@@ -1,0 +1,356 @@
+//
+@use './pseudo' as *;
+
+//the pool of tags, shown in the popup, styled to match the collection form
+.tag-manager {
+
+    //
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+
+    //
+    color: var(--colour-foreground);
+
+    //a long list scrolls on its own, so the column labels, the add box and done stay in view
+    .tag-list {
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+        max-height: 40vh;
+        overflow-y: auto;
+        margin: 0;
+        padding: 0.2rem;
+        list-style: none;
+    }
+
+    //handle | name | rename | delete | global
+    .tag-row {
+
+        //
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+
+        //
+        padding: 0.3rem 0.4rem;
+        border-radius: 0.3rem;
+
+        //
+        transition: background-color 0.1s ease;
+
+        //
+        &:hover, &.dragging {
+            background-color: color-mix(in srgb, var(--colour-foreground), transparent 92%);
+        }
+
+        //
+        &.dragging {
+            outline: 0.1rem dashed color-mix(in srgb, var(--colour-foreground), transparent 60%);
+        }
+
+    }
+
+    //
+    .tag-handle, .tag-icon {
+
+        //
+        all: unset;
+
+        //
+        width: 1.75rem;
+        height: 1.75rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        //
+        border-radius: 0.3rem;
+        opacity: 0.6;
+
+        //
+        &:focus-visible {
+            outline: 0.2rem solid var(--colour-blue);
+            outline-offset: 0.1rem;
+        }
+
+    }
+
+    //
+    button.tag-icon {
+
+        //
+        cursor: pointer;
+
+        //
+        &:hover {
+            opacity: 1;
+            background-color: color-mix(in srgb, var(--colour-foreground), transparent 90%);
+        }
+
+    }
+
+    //
+    [data-action="delete-tag"]:hover {
+        color: var(--colour-red);
+    }
+
+    //touch-action stops a touch drag scrolling the popup instead
+    .tag-handle {
+        cursor: grab;
+        touch-action: none;
+    }
+
+    //an input that looks like plain text until it's focused
+    .tag-label {
+
+        //
+        flex: 1;
+        min-width: 0;
+
+        //
+        padding: 0.3rem 0.5rem;
+        border: 0.15rem solid transparent;
+        border-radius: 0.2rem;
+
+        //
+        background: none;
+        color: var(--colour-foreground);
+        font: inherit;
+        font-weight: 600;
+
+        //
+        &:is(input) {
+
+            //
+            outline: none;
+
+            //
+            &:hover {
+                border-color: #767676;
+            }
+
+            //
+            &:focus {
+                border-color: var(--colour-blue);
+                background-color: #4c4c4c;
+            }
+
+        }
+
+    }
+
+    //the labels over the switch columns, lined up with the rows below
+    .tag-columns {
+
+        //
+        display: flex;
+        justify-content: flex-end;
+        gap: 0.4rem;
+
+        //lined up with the rows, which sit inside the list's padding
+        margin-block-end: -1rem;
+        padding-inline: 0.6rem;
+
+        //
+        font-size: 0.85em;
+        font-weight: 600;
+        opacity: 0.7;
+
+        //over the names, past the handle and the rename box's padding and border, so it starts where the names do
+        .tag-columns-name {
+            flex: 1;
+            padding-inline-start: calc(1.75rem + 0.4rem + 0.5rem + 0.15rem);
+        }
+
+        //
+        .tag-column {
+            display: block;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            text-align: center;
+        }
+
+    }
+
+    //the same width in the header and the rows, so they line up
+    .tag-column {
+
+        //
+        flex-shrink: 0;
+        width: 5rem;
+
+        //
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        //room for the reset button, beside the switch so the switch doesn't move when it shows up
+        &.tag-column-collection {
+            position: relative;
+            width: 7.5rem;
+        }
+
+        //
+        [data-action="reset-collection"] {
+            position: absolute;
+            inset-inline-end: 0;
+        }
+
+    }
+
+    //
+    .tag-icon[hidden] {
+        display: none;
+    }
+
+    //a sliding on/off switch
+    .switch {
+
+        //
+        all: unset;
+
+        //
+        position: relative;
+        flex-shrink: 0;
+        width: 2.4rem;
+        height: 1.3rem;
+
+        //
+        border-radius: 999px;
+        border: 0.05rem solid #bdbdbd;
+        background: #464646;
+        cursor: pointer;
+        transition: background-color 0.15s ease, border-color 0.15s ease;
+
+        //
+        .switch-thumb {
+            position: absolute;
+            inset-block-start: 0.2rem;
+            inset-inline-start: 0.2rem;
+            width: 0.9rem;
+            height: 0.9rem;
+            border-radius: 50%;
+            background: var(--colour-foreground);
+            transition: transform 0.15s ease;
+        }
+
+        //
+        &[aria-checked="true"] {
+
+            //
+            border-color: #4caf50;
+            background: color-mix(in srgb, #4caf50 45%, #464646);
+
+            //
+            .switch-thumb {
+                transform: translateX(1.1rem);
+            }
+
+        }
+
+        //set for the collection rather than following global
+        &.chosen {
+            outline: 0.15rem solid var(--colour-blue);
+            outline-offset: 0.15rem;
+        }
+
+        //
+        &:focus-visible {
+            outline: 0.2rem solid var(--colour-blue);
+            outline-offset: 0.15rem;
+        }
+
+        //caught and shiny
+        &:disabled {
+            cursor: default;
+            opacity: 0.5;
+        }
+
+    }
+
+    //
+    .tag-add {
+
+        //
+        display: flex;
+        gap: 0.5rem;
+
+        //
+        input {
+
+            //
+            flex: 1;
+            padding: 0.5rem 0.7rem;
+
+            //
+            border: 0.15rem solid #767676;
+            border-radius: 0.2rem;
+            outline: none;
+
+            //
+            background-color: #4c4c4c;
+            color: var(--colour-foreground);
+
+            //
+            &:focus {
+                border-color: var(--colour-blue);
+            }
+
+        }
+
+    }
+
+    //
+    .tag-add button, .tag-manager-actions button {
+
+        //
+        padding: 0.5rem 1rem;
+        border-radius: 0.3rem;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        background: rgba(255, 255, 255, 0.05);
+        color: var(--colour-foreground);
+        cursor: pointer;
+        transition: background-color 0.15s ease;
+
+        //
+        &:hover {
+            background: rgba(255, 255, 255, 0.12);
+        }
+
+    }
+
+    //kept at the bottom of the popup, like the collection form's actions
+    .tag-manager-actions {
+
+        //
+        position: sticky;
+        inset-block-end: 0;
+
+        //
+        display: flex;
+        justify-content: flex-end;
+
+        //
+        padding-block: 1rem 1.5rem;
+
+        //
+        background-color: var(--colour-floating-background);
+
+        //
+        &::before {
+            @include pseudo($inset-block-start: 0, $inset-inline: 0);
+            height: 1px;
+            background-color: color-mix(in srgb, var(--colour-foreground), transparent 80%);
+        }
+
+        //
+        button {
+            border-color: var(--colour-blue);
+            background: color-mix(in srgb, var(--colour-blue) 30%, #464646);
+        }
+
+    }
+
+}

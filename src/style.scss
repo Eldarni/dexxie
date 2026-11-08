@@ -20,6 +20,9 @@
 @use 'tabs.scss' as *;
 
 //
+@use 'tagManager.scss' as *;
+
+//
 @use 'background.scss' as *;
 
 //the colour of each pokemon type, used for the card backgrounds
@@ -460,6 +463,34 @@ main {
                 opacity: 1;
                 visibility: visible;
                 transform: translateY(0);
+            }
+
+        }
+
+        //opens the tag manager, styled like the collection selector next to it
+        .manage-tags {
+
+            //
+            all: unset;
+
+            //
+            padding: 0.5rem 0.8rem;
+            border-radius: 0.2rem;
+
+            //
+            color: var(--colour-foreground);
+            cursor: pointer;
+            transition: 0.1s;
+
+            //
+            &:hover {
+                background-color: color-mix(in srgb, var(--colour-foreground), transparent 90%);
+            }
+
+            //
+            &:focus-visible {
+                outline: 0.2rem solid var(--colour-blue);
+                outline-offset: 0.1rem;
             }
 
         }
