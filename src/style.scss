@@ -650,17 +650,16 @@ main {
 
         //
         margin-top: 1em;
-        padding: 0.4rem 1rem;
+        padding: 0.4rem 0.5rem;
 
-        // a dark translucent pill, so it doesn't look like something to type into
-        border-radius: 999px;
+        // dark and translucent, so it doesn't look like something to type into, rounded like the popups
+        border-radius: 0.5rem;
         background-color: rgba(0, 0, 0, 0.3);
 
         // on small screens the tags get a row of their own
         @media only screen and (max-width: 900px) {
             grid-template-columns: 1fr auto;
             grid-template-areas: "count clear" "tags tags";
-            border-radius: 1.25rem;
         }
 
         //
@@ -687,13 +686,15 @@ main {
             align-items: center;
             gap: 0.4rem;
 
-            //
-            padding: 0.3rem 0.8rem;
-            border-radius: 999px;
-            border: 0.05rem solid #bdbdbd;
+            // no border, the fill shows the state, the same height as the bar's rows, so the bar doesn't grow when they're shown
+            box-sizing: border-box;
+            height: 1.75rem;
+            padding: 0 0.6rem;
+            border-radius: 0.3rem;
+            border: none;
             background: #464646;
             color: var(--colour-foreground);
-            font-size: 0.95em;
+            font-size: 0.85em;
             font-weight: 500;
             cursor: pointer;
             transition: 0.1s;
@@ -709,7 +710,6 @@ main {
         button[data-state="on"] {
 
             //
-            border-color: #4caf50;
             background: color-mix(in srgb, #4caf50 30%, #464646);
 
             //
@@ -723,7 +723,6 @@ main {
         button[data-state="mixed"] {
 
             //
-            border-color: var(--colour-yellow);
             background: color-mix(in srgb, var(--colour-yellow) 25%, #464646);
 
             //

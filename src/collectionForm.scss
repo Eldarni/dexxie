@@ -80,13 +80,15 @@
         align-items: center;
         gap: 0.3rem;
 
-        //
-        padding: 0.3rem 0.8rem;
-        border-radius: 999px;
-        border: 0.05rem solid #bdbdbd;
+        //the same as the selection bar's tags, no border (the fill shows it's picked) and a fixed height
+        box-sizing: border-box;
+        height: 1.75rem;
+        padding: 0 0.6rem;
+        border-radius: 0.3rem;
+        border: none;
         background: #464646;
         color: var(--colour-foreground);
-        font-size: 0.9em;
+        font-size: 0.85em;
         font-weight: 500;
         cursor: pointer;
         transition: 0.1s;
@@ -98,8 +100,15 @@
 
         //picked
         &[aria-pressed="true"] {
-            border-color: #4caf50;
+
+            //
             background: color-mix(in srgb, #4caf50 30%, #464646);
+
+            //
+            &:hover {
+                background: color-mix(in srgb, #4caf50 45%, #464646);
+            }
+
         }
 
     }
