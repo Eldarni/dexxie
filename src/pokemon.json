@@ -12019,7 +12019,7 @@
     "family": "foongus"
   },
   {
-    "id": "frillish",
+    "id": "frillish-male",
     "number": 592,
     "name": {
       "en": "Frillish"
@@ -12034,7 +12034,37 @@
     "family": "frillish"
   },
   {
-    "id": "jellicent",
+    "id": "frillish-female",
+    "number": 592,
+    "name": {
+      "en": "Frillish"
+    },
+    "tags": [
+      "ghost",
+      "unova",
+      "water",
+      "go-available",
+      "go-shiny"
+    ],
+    "family": "frillish"
+  },
+  {
+    "id": "jellicent-male",
+    "number": 593,
+    "name": {
+      "en": "Jellicent"
+    },
+    "tags": [
+      "ghost",
+      "unova",
+      "water",
+      "go-available",
+      "go-shiny"
+    ],
+    "family": "frillish"
+  },
+  {
+    "id": "jellicent-female",
     "number": 593,
     "name": {
       "en": "Jellicent"
@@ -13501,7 +13531,7 @@
     "family": "scatterbug"
   },
   {
-    "id": "vivillon-highp-plains",
+    "id": "vivillon-high-plains",
     "number": 666,
     "name": {
       "en": "Vivillon (High Plains)"
@@ -13741,7 +13771,22 @@
     "family": "litleo"
   },
   {
-    "id": "pyroar",
+    "id": "pyroar-male",
+    "number": 668,
+    "name": {
+      "en": "Pyroar"
+    },
+    "tags": [
+      "fire",
+      "kalos",
+      "normal",
+      "go-available",
+      "go-shiny"
+    ],
+    "family": "litleo"
+  },
+  {
+    "id": "pyroar-female",
     "number": 668,
     "name": {
       "en": "Pyroar"

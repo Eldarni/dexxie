@@ -350,7 +350,8 @@ foongus
 forretress
 fraxure
 frigibax
-frillish
+frillish-male
+frillish-female
 froakie
 frogadier
 froslass
@@ -506,7 +507,8 @@ inteleon
 inteleon-gmax
 ivysaur
 jangmo-o
-jellicent
+jellicent-male
+jellicent-female
 jigglypuff
 jirachi
 jolteon
@@ -804,7 +806,8 @@ pumpkaboo-small
 pupitar
 purrloin
 purugly
-pyroar
+pyroar-male
+pyroar-female
 quagsire
 quaquaval
 quaxly
@@ -1163,7 +1166,7 @@ vivillon-continental
 vivillon-elegant
 vivillon-fancy
 vivillon-garden
-vivillon-highp-plains
+vivillon-high-plains
 vivillon-icy-snow
 vivillon-jungle
 vivillon-marine
