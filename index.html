@@ -40,6 +40,7 @@
             <button type="button" data-action="export-tags"><i class="fa-solid fa-download"></i><span>Export</span></button>
             <button type="button" data-action="import-tags"><i class="fa-solid fa-upload"></i><span>Import</span></button>
             <button type="button" data-action="copy-list"><i class="fa-solid fa-copy"></i><span>Copy List</span></button>
+            <button type="button" data-action="share-list"><i class="fa-solid fa-link"></i><span>Share</span></button>
         </div>
 
         <div class="search">
@@ -54,6 +55,11 @@
                 <div class="dropdown-menu"></div>
             </div>
             <button type="button" class="manage-tags" data-action="manage-tags" title="Manage tags" aria-label="Manage tags"><i class="fa-solid fa-tags"></i></button>
+        </div>
+
+        <div class="shared-banner" data-name="shared-banner" hidden>
+            <span data-name="shared-banner-text"></span>
+            <button type="button" data-action="exit-shared-list" title="Show the whole collection" aria-label="Exit shared list"><i class="fa-solid fa-xmark"></i></button>
         </div>
 
         <div class="content">

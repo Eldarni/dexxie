@@ -6,6 +6,9 @@ import { getPokemon, getTaggedPokemon } from './store.mjs';
 import { isSelected } from './selection.mjs';
 
 //
+import { getSharedIds } from './shareLink.mjs';
+
+//
 import { emit } from '../../utilities/events.mjs';
 
 //
@@ -114,11 +117,12 @@ export function renderPokemonList(searchString = null) {
 
 }
 
-//show only the cards matching the search, by hiding the rest
+//show only the cards matching the search (and in the shared list, if there is one), by hiding the rest
 export function filterPokemonList(searchString = null) {
 
-    //read the collection fresh, so a search by tag sees the current tags
-    const ids = new Set(filterPokemonBySearchString(getPokemon(), searchString).map(p => p.id));
+    //read the collection fresh, so a search by tag sees the current tags, then narrow to the shared list if there is one
+    const shared = getSharedIds();
+    const ids = new Set(filterPokemonBySearchString(getPokemon(), searchString).map(p => p.id).filter(id => (shared === null) || shared.has(id)));
 
     //
     document.querySelectorAll('[data-name="pokemon-results"] .pokemon').forEach(card => {

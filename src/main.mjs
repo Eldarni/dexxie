@@ -31,6 +31,9 @@ import { initialiseSelectionBar } from './common/selectionBar.mjs';
 import { showTagManager } from './common/tagManager.mjs';
 
 //
+import { initialiseShareLink, createShareLink } from './common/shareLink.mjs';
+
+//
 initializeAndMigrateStores();
 
 //
@@ -38,6 +41,9 @@ initialiseCollectionSelector();
 
 //
 initialiseSelectionBar();
+
+//before the first render, so a shared link is already applied
+initialiseShareLink();
 
 //
 const searchBar = document.getElementById('search-bar');
@@ -50,6 +56,9 @@ subscribe('pokemon-list-updated', () => renderPokemonList(searchBar.value));
 
 //a tag may have changed, so the cards need refreshing (their tags, and the sprite for caught or shiny)
 subscribe('pokemon-tags-changed', updateAllCardTags);
+
+//the shared list only hides and shows cards too, the collection's cards stay as they are
+subscribe('shared-list-changed', () => filterPokemonList(searchBar.value));
 
 //searching only hides and shows the cards already built, so it's quick enough to run on every keystroke
 searchBar.addEventListener('input', (event) => {
@@ -144,3 +153,20 @@ subscribe('selection-changed', () => {
 
 //tags belong to a collection, so a selection doesn't carry over
 subscribe('collection-changed', clearSelection);
+
+//a link to just the pokemon showing, it opens as a filter on whatever collection the other person has open
+document.querySelector('button[data-action="share-list"]').addEventListener('click', () => {
+
+    //
+    const ids = getVisiblePokemonIds();
+    if (ids.length === 0) {
+        toast('Nothing to share.', 'default', 3000);
+        return;
+    }
+
+    //
+    navigator.clipboard.writeText(createShareLink(ids)).then(() => {
+        toast('Link copied!', 'success', 3000);
+    });
+
+});

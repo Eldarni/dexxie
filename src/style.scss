@@ -364,6 +364,51 @@ main {
 
     }
 
+    // shown above the cards while a shared link is filtering them
+    .shared-banner {
+
+        //
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+
+        //
+        margin-bottom: 1em;
+        padding: 0.4rem 0.5rem 0.4rem 0.8rem;
+
+        // the same dark bar as the selection bar, with a blue edge so it reads as a mode rather than a control
+        border-radius: 0.5rem;
+        background-color: rgba(0, 0, 0, 0.3);
+        font-weight: 600;
+
+        // display flex would otherwise beat the hidden attribute
+        &[hidden] {
+            display: none;
+        }
+
+        //
+        button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 1.75rem;
+            width: 1.75rem;
+            border: none;
+            border-radius: 0.3rem;
+            background: #464646;
+            color: var(--colour-foreground);
+            cursor: pointer;
+            transition: 0.1s;
+
+            //
+            &:hover {
+                background: #767676;
+            }
+        }
+
+    }
+
     //
     .search {
 
