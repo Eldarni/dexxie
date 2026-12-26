@@ -13,6 +13,21 @@ To build for production:
 pnpm run build
 ```
 
+## Updating the data
+The generated files are committed, so these only need running when their source data changes.
+
+To write the tag lists in `data/tags` into `src/pokemon.json`:
+```bash
+pnpm run generate:tags
+```
+
+To convert the original sprites into `public/sprites`, using `data/sprite-mapping.json`:
+```bash
+pnpm run generate:sprites
+```
+The original sprites aren't committed. Put the official artwork PNGs in `data/sprites`, and the shiny versions in
+`data/sprites/shiny`. This replaces everything in `public/sprites`.
+
 ## Sources
 The Pokémon data comes from the [PokeAPI api-data repository](https://github.com/PokeAPI/api-data).
 

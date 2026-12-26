@@ -122,9 +122,10 @@ async function main() {
         console.error(`Missing ${missing.length} source sprites:\n${missing.join('\n')}`);
     }
 
-    //
+    //exit with an error so the pnpm command fails too (missing sprites are only a warning, as some pokemon have no shiny artwork)
     if (failed.length > 0) {
         console.error(`Failed to convert ${failed.length} sprites:\n${failed.join('\n')}`);
+        process.exitCode = 1;
     }
 
 }
