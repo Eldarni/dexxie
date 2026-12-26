@@ -701,6 +701,7 @@ naclstack
 naganadel
 natu
 necrozma
+necrozma-dawn-wings
 necrozma-dusk-mane
 nickit
 nidoking

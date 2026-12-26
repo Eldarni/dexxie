@@ -2893,8 +2893,7 @@
     "tags": [
       "normal",
       "kanto",
-      "gmax",
-      "go-shiny"
+      "gmax"
     ],
     "family": "eevee"
   },
@@ -3358,7 +3357,6 @@
       "fairy",
       "johto",
       "mega",
-      "go-shiny",
       "starter"
     ],
     "family": "chikorita"
@@ -3480,7 +3478,6 @@
       "dragon",
       "johto",
       "mega",
-      "go-shiny",
       "starter"
     ],
     "family": "totodile"
@@ -7375,8 +7372,7 @@
       "psychic",
       "steel",
       "hoenn",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "chingling"
   },
@@ -7419,8 +7415,7 @@
       "dark",
       "ghost",
       "hoenn",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "absol"
   },
@@ -9054,7 +9049,6 @@
       "dragon",
       "sinnoh",
       "mega",
-      "go-shiny",
       "pseudo-legendary"
     ],
     "family": "gible"
@@ -9130,8 +9124,7 @@
       "fighting",
       "steel",
       "sinnoh",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "riolu"
   },
@@ -9616,8 +9609,7 @@
       "ice",
       "ghost",
       "sinnoh",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "snorunt"
   },
@@ -9850,8 +9842,7 @@
       "steel",
       "sinnoh",
       "legendary",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "heatran"
   },
@@ -9968,8 +9959,7 @@
       "dark",
       "sinnoh",
       "mythical",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "darkrai"
   },
@@ -10356,7 +10346,6 @@
       "fighting",
       "unova",
       "mega",
-      "go-shiny",
       "starter"
     ],
     "family": "tepig"
@@ -10822,8 +10811,7 @@
       "ground",
       "steel",
       "unova",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "drilbur"
   },
@@ -11073,8 +11061,7 @@
       "bug",
       "poison",
       "unova",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "venipede"
   },
@@ -11411,8 +11398,7 @@
       "dark",
       "fighting",
       "unova",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "scraggy"
   },
@@ -12246,8 +12232,7 @@
     "tags": [
       "electric",
       "unova",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "tynamo"
   },
@@ -12565,8 +12550,7 @@
       "ground",
       "ghost",
       "unova",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "golett"
   },
@@ -13811,8 +13795,7 @@
       "fire",
       "normal",
       "kalos",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "litleo"
   },
@@ -14302,8 +14285,7 @@
     "tags": [
       "psychic",
       "kalos",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "espurr"
   },
@@ -14316,8 +14298,7 @@
     "tags": [
       "psychic",
       "kalos",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "espurr"
   },
@@ -14523,8 +14504,7 @@
       "rock",
       "fighting",
       "kalos",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "binacle"
   },
@@ -14568,8 +14548,7 @@
       "poison",
       "dragon",
       "kalos",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "skrelp"
   },
@@ -14735,8 +14714,7 @@
       "fighting",
       "flying",
       "kalos",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "hawlucha"
   },
@@ -15570,8 +15548,7 @@
       "fighting",
       "ice",
       "alola",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "crabrawler"
   },
@@ -16080,8 +16057,7 @@
       "bug",
       "steel",
       "alola",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "wimpod"
   },
@@ -16487,8 +16463,7 @@
       "normal",
       "dragon",
       "alola",
-      "mega",
-      "go-shiny"
+      "mega"
     ],
     "family": "drampa"
   },
@@ -16835,7 +16810,9 @@
       "alola",
       "legendary",
       "psychic",
-      "ghost"
+      "ghost",
+      "go-available",
+      "go-shiny"
     ],
     "family": "necrozma"
   },
@@ -16908,8 +16885,7 @@
       "fighting",
       "ghost",
       "mythical",
-      "go-available",
-      "go-shiny"
+      "go-available"
     ],
     "family": "marshadow"
   },
@@ -17044,8 +17020,7 @@
       "steel",
       "alola",
       "mythical",
-      "gmax",
-      "go-shiny"
+      "gmax"
     ],
     "family": null
   },
@@ -17313,8 +17288,7 @@
       "flying",
       "steel",
       "galar",
-      "gmax",
-      "go-shiny"
+      "gmax"
     ],
     "family": "rookidee"
   },
@@ -17618,8 +17592,7 @@
       "grass",
       "dragon",
       "galar",
-      "gmax",
-      "go-shiny"
+      "gmax"
     ],
     "family": "applin"
   },
@@ -17648,8 +17621,7 @@
       "grass",
       "dragon",
       "galar",
-      "gmax",
-      "go-shiny"
+      "gmax"
     ],
     "family": "applin"
   },
@@ -17850,8 +17822,7 @@
       "fire",
       "bug",
       "galar",
-      "gmax",
-      "go-shiny"
+      "gmax"
     ],
     "family": "sizzlipede"
   },
@@ -17990,8 +17961,7 @@
       "psychic",
       "fairy",
       "galar",
-      "gmax",
-      "go-shiny"
+      "gmax"
     ],
     "family": "hatenna"
   },
@@ -19507,7 +19477,8 @@
       "galar",
       "normal",
       "psychic",
-      "go-available"
+      "go-available",
+      "go-shiny"
     ],
     "family": "stantler"
   },
@@ -21157,7 +21128,6 @@
       "ice",
       "paldea",
       "mega",
-      "go-shiny",
       "pseudo-legendary"
     ],
     "family": "frigibax"

@@ -5,7 +5,6 @@ abomasnow-mega
 abra
 absol
 absol-mega
-absol-mega-z
 accelgor
 aegislash-blade
 aegislash-shield
@@ -27,7 +26,6 @@ ampharos-mega
 annihilape
 anorith
 appletun
-appletun-gmax
 applin
 araquanid
 arbok
@@ -58,14 +56,12 @@ baltoy
 banette
 banette-mega
 barbaracle
-barbaracle-mega
 barboach
 basculin-blue-striped
 basculin-red-striped
 basculin-white-striped
 bastiodon
 baxcalibur
-baxcalibur-mega
 bayleef
 beartic
 beautifly
@@ -132,7 +128,6 @@ caterpie
 celebi
 celesteela
 centiskorch
-centiskorch-gmax
 ceruledge
 cetitan
 cetoddle
@@ -157,7 +152,6 @@ chespin
 chikorita
 chimchar
 chimecho
-chimecho-mega
 chinchou
 chingling
 cinccino
@@ -183,11 +177,9 @@ corphish
 corsola
 corsola-galar
 corviknight
-corviknight-gmax
 corvisquire
 cottonee
 crabominable
-crabominable-mega
 crabrawler
 cradily
 cranidos
@@ -206,7 +198,6 @@ cutiefly
 cyndaquil
 dachsbun
 darkrai
-darkrai-mega
 darmanitan-galar-standard
 darmanitan-standard
 dartrix
@@ -248,12 +239,10 @@ dondozo
 donphan
 doublade
 dragalge
-dragalge-mega
 dragonair
 dragonite
 dragonite-mega
 drampa
-drampa-mega
 drapion
 dratini
 drifblim
@@ -280,9 +269,7 @@ dustox
 dwebble
 eelektrik
 eelektross
-eelektross-mega
 eevee
-eevee-gmax
 ekans
 electabuzz
 electivire
@@ -292,7 +279,6 @@ electrode-hisui
 elekid
 elgyem
 emboar
-emboar-mega
 emolga
 empoleon
 entei
@@ -300,7 +286,6 @@ escavalier
 espeon
 espurr
 excadrill
-excadrill-mega
 exeggcute
 exeggutor
 exeggutor-alola
@@ -313,7 +298,6 @@ fearow
 feebas
 fennekin
 feraligatr
-feraligatr-mega
 ferroseed
 ferrothorn
 fidough
@@ -326,7 +310,6 @@ flabebe-white
 flabebe-yellow
 flamigo
 flapple
-flapple-gmax
 flareon
 fletchinder
 fletchling
@@ -353,7 +336,6 @@ frillish-female
 froakie
 frogadier
 froslass
-froslass-mega
 frosmoth
 fuecoco
 furfrou-dandy
@@ -375,7 +357,6 @@ garbodor
 garbodor-gmax
 garchomp
 garchomp-mega
-garchomp-mega-z
 gardevoir
 gardevoir-mega
 gastly
@@ -414,9 +395,7 @@ golem
 golem-alola
 golett
 golisopod
-golisopod-mega
 golurk
-golurk-mega
 goodra
 goodra-hisui
 goomy
@@ -460,15 +439,12 @@ happiny
 hariyama
 hatenna
 hatterene
-hatterene-gmax
 hattrem
 haunter
 hawlucha
-hawlucha-mega
 haxorus
 heatmor
 heatran
-heatran-mega
 heliolisk
 helioptile
 heracross
@@ -585,7 +561,6 @@ lotad
 loudred
 lucario
 lucario-mega
-lucario-mega-z
 ludicolo
 lugia
 lumineon
@@ -626,7 +601,6 @@ mareep
 marill
 marowak
 marowak-alola
-marshadow
 marshtomp
 masquerain
 maushold-family-of-four
@@ -637,16 +611,12 @@ medicham
 medicham-mega
 meditite
 meganium
-meganium-mega
 melmetal
-melmetal-gmax
 meloetta-aria
 meltan
 meowscarada
 meowstic-female
-meowstic-female-mega
 meowstic-male
-meowstic-male-mega
 meowth
 meowth-alola
 meowth-galar
@@ -691,6 +661,7 @@ murkrow
 musharna
 natu
 necrozma
+necrozma-dawn-wings
 necrozma-dusk-mane
 nickit
 nidoking
@@ -796,7 +767,6 @@ purrloin
 purugly
 pyroar-male
 pyroar-female
-pyroar-mega
 pyukumuku
 quagsire
 quaquaval
@@ -880,10 +850,8 @@ sceptile-mega
 scizor
 scizor-mega
 scolipede
-scolipede-mega
 scorbunny
 scrafty
-scrafty-mega
 scraggy
 scyther
 seadra
@@ -1192,6 +1160,7 @@ wormadam-trash
 wugtrio
 wurmple
 wynaut
+wyrdeer
 xatu
 xerneas
 xurkitree
