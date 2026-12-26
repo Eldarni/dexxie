@@ -168,6 +168,7 @@ clauncher
 clawitzer
 claydol
 clefable
+clefable-mega
 clefairy
 cleffa
 clobbopus
@@ -274,6 +275,7 @@ dugtrio-alola
 dunsparce
 duosion
 duraludon
+duraludon-gmax
 durant
 dusclops
 dusknoir
@@ -808,6 +810,7 @@ purrloin
 purugly
 pyroar-male
 pyroar-female
+pyukumuku
 quagsire
 quaquaval
 quaxly

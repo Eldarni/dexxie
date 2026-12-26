@@ -119,6 +119,7 @@ cacturne
 camerupt
 camerupt-mega
 carbink
+carkol
 carnivine
 carracosta
 carvanha
@@ -172,6 +173,7 @@ clefairy
 cleffa
 clodsire
 cloyster
+coalossal
 cobalion
 cofagrigus
 combee
@@ -795,6 +797,7 @@ purugly
 pyroar-male
 pyroar-female
 pyroar-mega
+pyukumuku
 quagsire
 quaquaval
 quaxly
@@ -839,6 +842,7 @@ rillaboom-gmax
 riolu
 rockruff
 roggenrola
+rolycoly
 rookidee
 roselia
 roserade

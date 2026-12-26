@@ -828,6 +828,7 @@
       "flying",
       "kanto",
       "mega",
+      "go-available",
       "go-shiny"
     ],
     "family": "cleffa"
@@ -16122,7 +16123,9 @@
     },
     "tags": [
       "alola",
-      "water"
+      "water",
+      "go-available",
+      "go-shiny"
     ],
     "family": "pyukumuku"
   },
@@ -17526,7 +17529,8 @@
     "tags": [
       "galar",
       "rock",
-      "go-available"
+      "go-available",
+      "go-shiny"
     ],
     "family": "rolycoly"
   },
@@ -17540,7 +17544,8 @@
       "fire",
       "galar",
       "rock",
-      "go-available"
+      "go-available",
+      "go-shiny"
     ],
     "family": "rolycoly"
   },
@@ -17554,7 +17559,8 @@
       "fire",
       "galar",
       "rock",
-      "go-available"
+      "go-available",
+      "go-shiny"
     ],
     "family": "rolycoly"
   },
@@ -19179,6 +19185,7 @@
       "dragon",
       "galar",
       "gmax",
+      "go-available",
       "go-shiny"
     ],
     "family": "duraludon"
