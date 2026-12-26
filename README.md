@@ -4,13 +4,13 @@ Dexxie is a tag based, searchable pokedex for tracking things like shiny dex com
 
 ## Running locally
 ```bash
-npm install
-npm run dev
+pnpm install
+pnpm run dev
 ```
 
 To build for production:
 ```bash
-npm run build
+pnpm run build
 ```
 
 ## Sources

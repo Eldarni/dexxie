@@ -1,0 +1,9 @@
+# only install versions that have been published for at least 7 days (in minutes)
+minimumReleaseAge: 10080
+
+# refuse a version published with weaker proof of origin than earlier ones
+trustPolicy: no-downgrade
+
+# install scripts are blocked unless allowed here (true to allow, false to block)
+allowBuilds:
+  "@parcel/watcher": false
